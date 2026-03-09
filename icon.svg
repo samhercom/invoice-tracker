@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- Background -->
+  <rect width="512" height="512" fill="#0a0a0a"/>
+
+  <!-- Red top bar -->
+  <rect x="0" y="0" width="512" height="32" fill="#cc0000"/>
+
+  <!-- Document body -->
+  <rect x="96" y="80" width="280" height="340" fill="#f5f3ee" rx="0"/>
+
+  <!-- Dog-ear fold -->
+  <polygon points="376,80 376,140 316,80" fill="#ddd"/>
+  <polygon points="376,140 316,140 316,80" fill="#bbb"/>
+
+  <!-- Header rule on doc -->
+  <rect x="96" y="80" width="220" height="8" fill="#0a0a0a"/>
+
+  <!-- Text lines simulation -->
+  <rect x="116" y="112" width="120" height="8" fill="#0a0a0a" rx="1"/>
+  <rect x="116" y="130" width="80" height="6" fill="#bbb" rx="1"/>
+
+  <!-- Divider -->
+  <rect x="116" y="152" width="240" height="3" fill="#0a0a0a"/>
+
+  <!-- Invoice rows -->
+  <rect x="116" y="167" width="140" height="7" fill="#555" rx="1"/>
+  <rect x="296" y="167" width="60" height="7" fill="#007700" rx="1"/>
+
+  <rect x="116" y="186" width="120" height="7" fill="#555" rx="1"/>
+  <rect x="296" y="186" width="60" height="7" fill="#cc0000" rx="1"/>
+
+  <rect x="116" y="205" width="130" height="7" fill="#555" rx="1"/>
+  <rect x="296" y="205" width="60" height="7" fill="#555" rx="1"/>
+
+  <rect x="116" y="224" width="100" height="7" fill="#555" rx="1"/>
+  <rect x="296" y="224" width="60" height="7" fill="#333" rx="1"/>
+
+  <!-- Divider -->
+  <rect x="116" y="248" width="240" height="3" fill="#0a0a0a"/>
+
+  <!-- Big dollar total -->
+  <text x="116" y="310" font-family="Impact, Arial Black, sans-serif" font-size="72" font-weight="900" fill="#0a0a0a" letter-spacing="-3">$</text>
+  <text x="156" y="310" font-family="Impact, Arial Black, sans-serif" font-size="72" font-weight="900" fill="#0a0a0a" letter-spacing="-3">15K</text>
+
+  <rect x="116" y="318" width="240" height="3" fill="#cc0000"/>
+
+  <!-- Bottom label -->
+  <rect x="0" y="450" width="512" height="62" fill="#0a0a0a"/>
+  <text x="256" y="493" font-family="Impact, Arial Black, sans-serif" font-size="28" font-weight="900" fill="#f5f3ee" text-anchor="middle" letter-spacing="4">INVOICE TRACKER</text>
+</svg>
